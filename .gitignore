@@ -1,0 +1,17 @@
+# Python / Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Testing / Caches
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+
+# OS / Editor
+.DS_Store
